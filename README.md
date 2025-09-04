@@ -36,11 +36,17 @@ If the next slot isn’t booked before 30 minutes, the 20 min buffer is reassign
 📲 Smart Notification System – Reminders, conflict alerts, and personalized offers.
 
 👥 Team Members & Roles
+
 Vishwa P – Full-Stack Developer & GenAI
+
 Sanjivkumar J – Full-Stack Developer
+
 Rayyan – Full-Stack Developer
+
 Arun Srinivas A – Machine Learning
+
 Rohan Kumar K V – Machine Learning & Chatbot
+
 
 # 🚗 Smart Parking System - Hackathon Project
 
