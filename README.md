@@ -1,24 +1,38 @@
 ❓ Asked Questions & Solutions
 1. Driver Conflict
+
 Problem: Multiple drivers claim the same slot.
+
 Solution:
+
 Use phone GPS or GPS-enabled camera to verify.
+
 If a conflict arises:
+
 Fine collected directly from the parked driver’s wallet.
+
 Reroute the incoming driver to the next available slot.
 
-2. Buffer Time Wastage
+3. Buffer Time Wastage
+
 Problem: 20 min buffer time between slots might go unused if the next slot isn’t booked.
+
 Solution:
+
 If the next slot isn’t booked before 30 minutes, the 20 min buffer is reassigned for bike parking.
 
 🌟 Unique Features
+
 🤖 Agentic Booking Chatbot – Conversational booking experience.
+
 💰 Dynamic Pricing & Personalized Slot Recommendation – Smarter allocation and better efficiency.
+
 🏦 Wallet Payment Method – Especially for agents and fine deductions.
 
 🔮 Future Ideas
+
 🗺 Agentic Slot Booking using Google Maps Integration.
+
 📲 Smart Notification System – Reminders, conflict alerts, and personalized offers.
 
 👥 Team Members & Roles
